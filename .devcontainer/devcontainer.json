@@ -1,0 +1,17 @@
+{
+  "name": "Ollama MCP Android",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.11"
+    }
+  },
+  "postCreateCommand": "bash scripts/setup.sh",
+  "forwardPorts": [11434, 3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "MCP Server",
+      "onAutoForward": "notify"
+    }
+  }
+}
